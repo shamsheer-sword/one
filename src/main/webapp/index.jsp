@@ -1090,7 +1090,7 @@
                 </button>
                 <a class="brand" href="#">
                     <i class="fas fa-store-alt"></i>
-                    <span>Nexus<span class="accent">Shop</span></span>
+                    <span>Nexus2<span class="accent">Shop</span></span>
                 </a>
             </div>
 
